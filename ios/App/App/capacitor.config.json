@@ -4,8 +4,7 @@
 	"webDir": "dist",
 	"ios": {
 		"contentInset": "automatic",
-		"allowsLinkPreview": false,
-		"scrollEnabled": false
+		"allowsLinkPreview": false
 	},
 	"server": {
 		"iosScheme": "capacitor"
