@@ -1,0 +1,16 @@
+{
+	"appId": "com.vitedemo.app",
+	"appName": "vite-demo",
+	"webDir": "dist",
+	"ios": {
+		"contentInset": "automatic",
+		"allowsLinkPreview": false,
+		"scrollEnabled": false
+	},
+	"server": {
+		"iosScheme": "capacitor"
+	},
+	"packageClassList": [
+		"StatusBarPlugin"
+	]
+}
